@@ -7,14 +7,7 @@
   --btn: #f4f4f4;
   --btn-ink: #000;
   --link: #2ef0dc;
-  /* chart roles */
-  --key: #1bff6a;      /* the value that matters */
-  --ref: #ffb020;      /* the comparison */
-  --dot: #1bff6a;
-  --grid: #242424;
-  --t0: #6a35ff; --t1: #b02ae0; --t2: #f0308f; --t3: #ff6242; --t4: #ffa524; --t5: #ffe24d;
-  --dot-op: .75;
-  --mark: #1bff6a; --mark-ink: #000;
+    --key: #1bff6a;
   color-scheme: dark;
 }
 :root[data-mode="light"] {
@@ -26,12 +19,6 @@
   --btn-ink: #f5f0e6;
   --link: #1f2f54;
   --key: #a63d2f;
-  --ref: #1f2f54;
-  --dot: #141414;
-  --grid: #ddd5c5;
-  --t0: #141414; --t1: #141414; --t2: #141414; --t3: #141414; --t4: #141414; --t5: #141414;
-  --dot-op: .3;
-  --mark: transparent; --mark-ink: #141414;
   color-scheme: light;
 }
 
@@ -110,31 +97,28 @@ figcaption { color: var(--mut); font-size: 14.5px; line-height: 1.5; margin-top:
 .strip img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .strip.two img { aspect-ratio: auto; object-fit: contain; }
 .strip figcaption { margin-top: 8px; }
-.eq { font: 400 clamp(24px, 3.4vw, 42px)/1.4 "Libre Baskerville", Georgia, serif; margin: 0 0 26px; }
-.eq i { font-style: italic; }
-.eq sub, .eq sup { font-size: .58em; line-height: 0; }
-.eq mark { background: var(--mark); color: var(--mark-ink); padding: 0 .18em; border-bottom: 3px solid var(--key); }
-.map-l { display: none; }
-[data-mode="light"] .map-l { display: block; }
-[data-mode="light"] .map-d { display: none; }
 
-/* charts */
-svg.ch { display: block; width: 100%; overflow: visible; font: 13.5px "DM Sans", system-ui, sans-serif; }
-.ch text { fill: var(--mut); }
-.ch .lab { fill: var(--ink); }
-.ch .k { fill: var(--key); font-weight: 600; }
-.ch .r { fill: var(--ref); font-weight: 600; }
-.ch .g { stroke: var(--grid); }
-.ch .ax { stroke: var(--mut); }
+/* original figures: shown untouched, in a thin frame */
+.zoom { display: block; width: 100%; padding: 0; border: 1px solid var(--line); background: #fff; cursor: zoom-in; }
+.zoom img { width: 100%; height: auto; }
+.strip .zoom img { aspect-ratio: auto; object-fit: contain; }
+.strip .wide { grid-column: span 2; }
+.strip.two { align-items: start; }
+.law { white-space: nowrap; font-family: "Libre Baskerville", Georgia, serif; color: var(--key); }
+.law sup { font-size: .65em; line-height: 0; }
+.sub { margin: 64px 0 20px; }
+.certs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 24px; }
+.certs .zoom img { aspect-ratio: 4 / 3; object-fit: contain; }
+.certs h4 { margin-top: 14px; }
+.certs p { font-size: 15px; margin-top: 4px; }
 
 /* experience, education */
 .row { display: grid; grid-template-columns: minmax(0, 210px) minmax(0, 1fr); gap: 8px 40px; padding: 26px 0; border-top: 1px solid var(--line); }
 .row h3 { font-size: 21px; }
 .row p { margin-top: 8px; }
-.exp { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 300px); gap: clamp(32px, 6vw, 80px); align-items: start; }
-.cert { padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: min(420px, 100%); margin-top: 18px; }
 dialog { border: 0; padding: 0; background: var(--bg); max-width: min(1200px, 94vw); }
 dialog::backdrop { background: rgb(0 0 0 / .85); }
+dialog img { max-height: 84vh; width: auto; margin: 0 auto; background: #fff; }
 dialog button { display: block; margin-left: auto; min-height: 44px; padding: 0 20px; background: none; border: 0; color: var(--ink); font: inherit; cursor: pointer; }
 table { border-collapse: collapse; width: 100%; margin-top: 56px; }
 caption { text-align: left; font-weight: 600; padding-bottom: 12px; }
@@ -151,14 +135,15 @@ footer small { color: var(--mut); font-size: 14px; }
 @media (max-width: 860px) {
   .bar nav { display: none; }
   .mode { margin-left: auto; }
-  .why, .body, .exp { grid-template-columns: minmax(0, 1fr); }
+  .why, .body { grid-template-columns: minmax(0, 1fr); }
   .why img { max-width: 220px; }
-  .exp figure { max-width: 300px; }
   .cols { grid-template-columns: minmax(0, 1fr); }
   .strip, .strip.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .certs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .strip.three figure:first-child { grid-column: 1 / -1; }
   .strip.three figure:first-child img { aspect-ratio: 4 / 3; }
   .row { grid-template-columns: minmax(0, 1fr); }
 }
+@media (max-width: 560px) { .certs, .strip.two { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 @media print { .bar, .btns { display: none; } }
