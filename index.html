@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ángel Candelaria, CERN Summer Student Programme 2027</title>
+<meta name="claude:search" content="Personal portfolio of a mechanical engineering student applying to a summer research programme. One page with projects, charts, experience and education. Black background with neon charts, plus a beige paper theme with a toggle.">
+<meta name="description" content="Portfolio of Ángel Candelaria, mechanical engineering student at Universidad de Monterrey, for the CERN Summer Student Programme 2027.">
+<script>try { document.documentElement.dataset.mode = localStorage.getItem('mode') === 'light' ? 'light' : 'dark'; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#why">Skip to content</a>
+<div class="bar"><div class="wrap">
+  <a class="serif" href="#top">Ángel Candelaria</a>
+  <nav aria-label="Sections">
+    <a href="#why">Why CERN</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="mode" id="mode" type="button" aria-label="Switch to light theme">
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A8.8 8.8 0 0 1 9.4 3.5a8.8 8.8 0 1 0 11.1 11.1z"/></svg>
+  </button>
+</div></div>
+
+<main id="top">
+<section class="cover"><div class="wrap">
+  <h1>Ángel Candelaria</h1>
+  <p class="lead">Mechanical engineering student, drawn to the machines behind discovery.</p>
+  <p class="prog">CERN Summer Student Programme 2027</p>
+  <p class="areas">Mechanical design · Materials and testing · Data and Python</p>
+  <div class="btns">
+    <a class="btn" href="https://github.com/acandelariaa/Angel_Candelaria_Portfolio/raw/main/CV_Candelaria_English.pdf">Download CV</a>
+    <a class="btn line" href="#contact">Contact</a>
+  </div>
+</div></section>
+
+<section id="why"><div class="wrap">
+  <h2>Why CERN</h2>
+  <div class="why">
+    <div>
+      <p>Since I was a child, I have been fascinated by how we discover particles and explain the behaviour of the universe with the tools within our reach. As a mechanical engineering student, I am just as drawn to the machine that makes it possible: an accelerator of extraordinary complexity, developed over a few decades. It still amazes me that particles may be colliding there at this very moment.</p>
+      <p>That fascination became a goal when I met a professor at my university who had been at CERN. I sought his advice on how to get there, and it made the path feel real.</p>
+      <p>Behind every collision there is engineering: structures, materials, precision manufacturing and data. Those are the areas I have worked in, from machining and case-hardening steel specimens to building machine learning models. At CERN, I want to learn how engineering at that scale is done, and contribute to it.</p>
+    </div>
+    <img src="img/portrait.jpg" width="640" height="779" alt="Portrait of Ángel Candelaria">
+  </div>
+</div></section>
+
+<section id="contribute"><div class="wrap">
+  <h2>What I can contribute</h2>
+  <div class="cols">
+    <div><h3>Mechanical design</h3><p>3D modelling and structural analysis in Creo Parametric as an intern at John Deere. Coursework in finite elements, mechanisms and mechanics of materials.</p></div>
+    <div><h3>Materials and testing</h3><p>I have taken a part from CAD to lathe, furnace, microscope and hardness tester. <a href="#steel">See the steel project</a>.</p></div>
+    <div><h3>Data and Python</h3><p>Data cleaning, modelling and evaluation on clinical and astronomical datasets. <a href="#exoplanets">See the exoplanet project</a>.</p></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+
+  <article class="proj" id="steel">
+    <header><h3>Case-hardening of AISI 1018 steel</h3><p>Materials laboratory, team of four, 2025</p></header>
+    <div class="body">
+      <figure>
+        <p class="fig-t">Hardness rose with time in the furnace</p>
+        <svg class="ch" id="c-steel" role="img" aria-label="Hardness readings in HRA after carburizing. Averages: 52.6 at 6 hours, 53.6 at 12 hours, 55.5 at 24 hours."></svg>
+        <figcaption>Five Rockwell A readings per specimen, with the average marked. The untreated specimen was too soft for this scale and was measured in HRB (average 55.8), so it is not plotted here.</figcaption>
+      </figure>
+      <dl>
+        <div><dt>Question</dt><dd>How does carburizing time affect hardness and fatigue life?</dd></div>
+        <div><dt>Method</dt><dd>One untreated specimen and three carburized at 900 °C for 6, 12 and 24 hours, followed by fatigue testing, metallography and hardness testing.</dd></div>
+        <div><dt>Result</dt><dd>Average hardness rose with carburizing time. All three carburized specimens outlasted the untreated one in fatigue testing.</dd></div>
+        <div class="role"><dt>My role</dt><dd>I designed the specimens in CAD, machined them on the lathe, and carried out the heat treatment, metallography, hardness tests and data recording.</dd></div>
+        <div><dt>Scope</dt><dd>Exploratory study, one specimen per condition.</dd></div>
+      </dl>
+    </div>
+    <div class="strip">
+      <figure><img src="img/specimens.jpg" alt="Four machined steel fatigue specimens held in a hand" loading="lazy"><figcaption>The four specimens after turning</figcaption></figure>
+      <figure><img src="img/carburized.jpg" alt="A dark carburized specimen beside a bright untreated one" loading="lazy"><figcaption>Carburized, left, and as machined</figcaption></figure>
+      <figure><img src="img/hardness.jpg" alt="Specimen under a Rockwell hardness indenter" loading="lazy"><figcaption>Rockwell hardness test</figcaption></figure>
+      <figure><img src="img/micrograph.jpg" alt="Micrograph showing the grain structure of the steel near its edge" loading="lazy"><figcaption>Grain structure near the edge</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj" id="tribology">
+    <header><h3>Coconut and olive oil as lubricants</h3><p>Tribology, team of three, 2025</p></header>
+    <div class="body">
+      <figure>
+        <p class="fig-t">Both oil films broke down at about 10 seconds</p>
+        <svg class="ch" id="c-tribo" role="img" aria-label="Friction torque against time for coconut and olive oil. Coconut oil rises at about 5 seconds, olive oil at about 7.5 seconds, and both peak near 10 seconds."></svg>
+        <figcaption>Friction torque in a four-ball test as the load increases. Curves digitised from our original plot.</figcaption>
+      </figure>
+      <dl>
+        <div><dt>Question</dt><dd>Can vegetable oils stand in for a synthetic lubricant?</dd></div>
+        <div><dt>Method</dt><dd>Four-ball tests on coconut and olive oil under increasing load, then 3D microscopy of the wear scars. Published data served as the synthetic reference.</dd></div>
+        <div><dt>Result</dt><dd>Olive oil kept friction low for longer, but both films failed at about 10 seconds. Average wear scars were similar: 2.83 mm for coconut and 2.73 mm for olive.</dd></div>
+        <div class="role"><dt>My role</dt><dd>I contributed to the literature research and to running the four-ball tests.</dd></div>
+        <div><dt>Scope</dt><dd>We did not test a synthetic oil ourselves, and the published tests used different conditions, so the comparison is only indicative.</dd></div>
+      </dl>
+    </div>
+    <div class="strip three">
+      <figure><img src="img/four-ball.jpg" alt="Open four-ball test cup with steel balls inside" loading="lazy"><figcaption>The four-ball test cup</figcaption></figure>
+      <figure><img src="img/wear-coconut.png" style="object-fit:contain" alt="3D height map of the wear scar left with coconut oil" loading="lazy"><figcaption>Wear scar with coconut oil, 3D microscope. Colour shows height, over about 0.34 mm</figcaption></figure>
+      <figure><img src="img/wear-olive.png" style="object-fit:contain" alt="3D height map of the wear scar left with olive oil" loading="lazy"><figcaption>Wear scar with olive oil. Colour shows height, over about 0.28 mm</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj" id="exoplanets">
+    <header><h3>Predicting the temperature of exoplanets</h3><p>Machine learning course project, 2026</p></header>
+    <p class="eq"><i>T</i><sub>eq</sub> ≈ 278 K · <mark><i>S</i><sup> 1/4</sup></mark></p>
+    <div class="body">
+      <figure>
+        <p class="fig-t">The data follow a simple physical law</p>
+        <svg class="ch" id="c-exo" role="img" aria-label="Scatter plot of equilibrium temperature against starlight received for 4,206 exoplanets, on logarithmic axes, with the physical law and a fitted power law nearly overlapping."></svg>
+        <figcaption>4,206 planets with both values. Data: NASA Exoplanet Archive, February 2026. The law shown assumes a planet that reflects no light and spreads heat evenly.</figcaption>
+      </figure>
+      <dl>
+        <div><dt>Question</dt><dd>Can a planet's equilibrium temperature be predicted from its star and orbit?</dd></div>
+        <div><dt>Method</dt><dd>Data cleaning, then linear regression against a polynomial model with Lasso selection and cross-validation, in Python.</dd></div>
+        <div><dt>Result</dt><dd>The polynomial model reached R² = 0.907 on held-out data, against 0.668 for the first linear model.</dd></div>
+        <div><dt>What it means</dt><dd>The physical law alone explains a similar share (R² ≈ 0.91). A power law fitted to the data gives an exponent of 0.248, against 0.25 in theory. The model had mostly rediscovered known physics.</dd></div>
+        <div class="role"><dt>My role</dt><dd>Individual project: data preparation, modelling and evaluation.</dd></div>
+      </dl>
+    </div>
+    <p style="margin-top:28px"><a href="https://acandelariaa.github.io/Proyecto_primer_parcial_IA/">Read the original project (in Spanish)</a></p>
+  </article>
+
+  <article class="proj" id="dropout">
+    <header><h3>Dropout risk at a cerebral palsy institute</h3><p>Undergraduate research, UDEM and Instituto Nuevo Amanecer, 2025 to 2026</p></header>
+    <div class="body">
+      <figure>
+        <p class="fig-t">CatBoost lost the least accuracy on unseen data</p>
+        <svg class="ch" id="c-auc" role="img" aria-label="Test and training AUC for nine models. CatBoost has a test AUC of 0.82 and the smallest gap to training, 0.05."></svg>
+        <figcaption>AUC for nine models: 0.5 is chance, 1 is perfect. The line shows how far each model drops from training data to unseen data. Values read from our original plot.</figcaption>
+      </figure>
+      <dl>
+        <div><dt>Question</dt><dd>Which patients are at risk of leaving rehabilitation, and why?</dd></div>
+        <div><dt>Method</dt><dd>Nine classifiers trained on clinical, psychomotor and socioeconomic data, compared on accuracy and overfitting.</dd></div>
+        <div><dt>Result</dt><dd>Several models reached a test AUC above 0.82. CatBoost did so with the smallest gap between training and test. The programme attended and motor function level weighed most.</dd></div>
+        <div class="role"><dt>My role</dt><dd>As a research assistant, I worked on data cleaning, feature engineering, model training and evaluation in Python.</dd></div>
+      </dl>
+    </div>
+  </article>
+
+  <article class="proj" id="sharks">
+    <header><h3>Where will the sharks be?</h3><p>NASA Space Apps Challenge 2025, team Sharkmageddon, Global Nominee</p></header>
+    <div class="body">
+      <figure>
+        <p class="fig-t">Estimated shark presence in the western Atlantic</p>
+        <img class="map-d" src="img/shark-map-dark.png" width="720" height="563" alt="Map of estimated shark presence, highest off Florida, the Carolinas and the northern Gulf coast, with observed sharks as dots">
+        <img class="map-l" src="img/shark-map-light.png" width="720" height="563" alt="Map of estimated shark presence, highest off Florida, the Carolinas and the northern Gulf coast, with observed sharks as dots">
+        <figcaption>Stronger colour means higher estimated presence. Dots are observed sharks. Team result, recoloured for this page.</figcaption>
+      </figure>
+      <dl>
+        <div><dt>Challenge</dt><dd>Predict where sharks are likely to be from geographic, atmospheric and oceanographic data.</dd></div>
+        <div><dt>Method</dt><dd>Unsupervised learning, Markov chains and Monte Carlo simulation.</dd></div>
+        <div><dt>Result</dt><dd>The project was named a Global Nominee.</dd></div>
+        <div class="role"><dt>My role</dt><dd>I found and assessed data sources, researched the terminology, helped assemble the dataset, contributed to the interface and presented the results.</dd></div>
+      </dl>
+    </div>
+    <p style="margin-top:28px"><a href="https://github.com/Isaac24-Y/Sharkmageddon">See the team repository</a></p>
+  </article>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="exp">
+    <div>
+      <div class="row"><p class="mut">Oct 2026 to present</p><div><h3>Mechanical Design Intern, John Deere</h3><p>Mechanical design for cost reduction and new design proposals. Structural analysis and 3D modelling in Creo Parametric. Bills of materials.</p></div></div>
+      <div class="row"><p class="mut">2025 to present</p><div><h3>Academic Peer Tutor, UDEM</h3><p>Tutoring in differential equations, integral calculus, linear algebra, statics and mechanics of materials.</p></div></div>
+      <div class="row"><p class="mut">Oct 2022 to Jun 2023</p><div><h3>Technical Intern, FRISA Aerospace</h3><p>Industrial lathes, precision measurement with calipers and micrometers, blueprint reading and supervised tooling changes.</p></div></div>
+    </div>
+    <figure><img src="img/frisa.jpg" width="800" height="1067" alt="Ángel at a machine control panel, wearing safety glasses" loading="lazy"><figcaption>At FRISA Aerospace</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="row"><p class="mut">2023 to present<br>Expected graduation: December 2027</p><div>
+    <h3>B.Eng. Mechanical and Administrative Engineering</h3>
+    <p>Universidad de Monterrey (UDEM), Mexico. Full merit scholarship. Overall score of about 90 out of 100.</p>
+    <p>Relevant courses: Physics I and II, Physical Measurements and Metrology, Numerical Methods, Differential Equations, Linear Algebra, Probability and Statistics, Finite Element Method, Mechanics of Materials, Heat Transfer, Electric Circuits, Artificial Intelligence I.</p></div></div>
+  <div class="row"><p class="mut">July 2026</p><div>
+    <h3>Project Management Certificate</h3>
+    <p>Universidad Complutense de Madrid, Spain. 75-hour course, 5 ECTS, grade 9/10. Fully funded by UDEM and Fundación Complutense (tuition and travel).</p>
+    <p class="mut">University course certificate, not the PMI PMP® credential.</p>
+    <button class="cert" id="cert" type="button" aria-label="Enlarge the certificate"><img src="img/ucm-certificate.jpg" width="1500" height="1049" alt="Diploma from Universidad Complutense de Madrid" loading="lazy"></button></div></div>
+  <div class="row"><p class="mut">2026</p><div><h3>Machine Learning Specialization</h3><p>Stanford University and DeepLearning.AI, on Coursera.</p></div></div>
+  <div class="row"><p class="mut">2020 to 2023</p><div><h3>Technician in Industrial Machinery and Tools</h3><p>Preparatoria Politécnica Santa Catarina, Mexico. Valedictorian of the technical specialty. Full scholarship.</p></div></div>
+</div></section>
+
+<section id="outreach"><div class="wrap">
+  <h2>Outreach and activities</h2>
+  <div class="cols" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))">
+    <div><h3>AstroUDEM, astronomy club</h3><p>I present the club to students and faculty, and take part in talks and science fairs. I also co-organised an astronomy camp at the Tlapiani Observatory in Iturbide, Mexico.</p></div>
+    <div><h3>Model United Nations</h3><p>Delegate at UDEMUN in two consecutive editions, 2022 and 2023, representing assigned countries in multilateral debate and negotiation.</p></div>
+  </div>
+  <div class="strip three">
+    <figure><img src="img/observatory.jpg" alt="UDEM astronomical observatory building" loading="lazy"><figcaption>UDEM astronomical observatory</figcaption></figure>
+    <figure><img src="img/galaxy.jpg" alt="Spiral galaxy shown on a screen during an observing session" loading="lazy"><figcaption>A spiral galaxy on screen at an observing session</figcaption></figure>
+    <figure><img src="img/un-badge.jpg" alt="UDEMUN delegate badge for the United States" loading="lazy"><figcaption>Delegate badge, UDEMUN</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="cols">
+    <div><h3>Design and analysis</h3><p>Creo Parametric, Siemens NX, SolidWorks, Autodesk Inventor, Fusion 360, HyperMesh</p></div>
+    <div><h3>Data</h3><p>Python, machine learning, statistical analysis, Google Colab</p></div>
+    <div><h3>Workshop and lab</h3><p>Lathe work, precision measurement, blueprint reading, heat treatment, metallography, hardness testing</p></div>
+  </div>
+  <table>
+    <caption>How I work</caption>
+    <tr><th scope="row">Leadership</th><td>Led the case-hardening project</td></tr>
+    <tr><th scope="row">Teamwork</th><td>NASA Space Apps, Global Nominee team</td></tr>
+    <tr><th scope="row">Clear communication</th><td>Peer tutoring and astronomy outreach</td></tr>
+    <tr><th scope="row">Active listening</th><td>Tutoring sessions and Model UN negotiation</td></tr>
+    <tr><th scope="row">Adaptability</th><td>International summer programme in Madrid</td></tr>
+    <tr><th scope="row">Accountability</th><td>Full merit scholarship held since 2023</td></tr>
+  </table>
+  <table>
+    <caption>Languages</caption>
+    <tr><th scope="row">Spanish</th><td>Native</td></tr>
+    <tr><th scope="row">English</th><td>C1 Advanced (EF SET, 2024)</td></tr>
+  </table>
+</div></section>
+
+<section id="letters"><div class="wrap">
+  <h2>Recommendation letters</h2>
+  <!-- When a letter arrives: replace the heading with the referee's name and title, and the paragraph with a link. -->
+  <div class="cols letters">
+    <div><h4>Academic reference</h4><p class="mut">Letter available soon</p></div>
+    <div><h4>Academic reference</h4><p class="mut">Letter available soon</p></div>
+    <div><h4>Academic reference</h4><p class="mut">Letter available soon</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <a class="mail" href="mailto:juan.candelaria@udem.edu">juan.candelaria@udem.edu</a>
+  <div class="links"><a href="https://www.linkedin.com/in/juan-angel-candelaria-rodriguez-888777361">LinkedIn</a><a href="https://github.com/acandelariaa">GitHub</a><a href="https://github.com/acandelariaa/Angel_Candelaria_Portfolio/raw/main/CV_Candelaria_English.pdf">CV (PDF)</a></div>
+  <small>Ángel Candelaria, Monterrey, Mexico. Personal portfolio, not affiliated with CERN.</small>
+</div></footer>
+
+<dialog id="dlg" aria-label="Certificate"><button type="button" id="dlg-x">Close</button><img src="img/ucm-certificate.jpg" alt="Diploma from Universidad Complutense de Madrid for the project management course, 75 hours, July 2026" loading="lazy"></dialog>
+
+<script src="data/data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

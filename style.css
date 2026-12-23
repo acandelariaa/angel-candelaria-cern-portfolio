@@ -1,0 +1,164 @@
+/* Two themes: "dark" (lab screen, default) and "light" (printed paper). */
+:root {
+  --bg: #000;
+  --ink: #f4f4f4;
+  --mut: #a3a3a3;
+  --line: #2b2b2b;
+  --btn: #f4f4f4;
+  --btn-ink: #000;
+  --link: #2ef0dc;
+  /* chart roles */
+  --key: #1bff6a;      /* the value that matters */
+  --ref: #ffb020;      /* the comparison */
+  --dot: #1bff6a;
+  --grid: #242424;
+  --t0: #6a35ff; --t1: #b02ae0; --t2: #f0308f; --t3: #ff6242; --t4: #ffa524; --t5: #ffe24d;
+  --dot-op: .75;
+  --mark: #1bff6a; --mark-ink: #000;
+  color-scheme: dark;
+}
+:root[data-mode="light"] {
+  --bg: #f5f0e6;
+  --ink: #141414;
+  --mut: #5a554b;
+  --line: #cfc6b4;
+  --btn: #141414;
+  --btn-ink: #f5f0e6;
+  --link: #1f2f54;
+  --key: #a63d2f;
+  --ref: #1f2f54;
+  --dot: #141414;
+  --grid: #ddd5c5;
+  --t0: #141414; --t1: #141414; --t2: #141414; --t3: #141414; --t4: #141414; --t5: #141414;
+  --dot-op: .3;
+  --mark: transparent; --mark-ink: #141414;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink); overflow-x: clip;
+  font: 17px/1.6 "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  transition: background-color .3s, color .3s;
+}
+h1, h2, h3, .serif { font-family: "Libre Baskerville", Georgia, "Times New Roman", serif; font-weight: 700; text-wrap: balance; }
+h1 { font-size: clamp(42px, 9.2vw, 124px); line-height: 1.04; letter-spacing: -.025em; margin: 0; }
+h2 { font-size: clamp(30px, 4.6vw, 54px); line-height: 1.12; letter-spacing: -.015em; margin: 0 0 40px; }
+h3 { font-size: clamp(23px, 2.7vw, 34px); line-height: 1.22; margin: 0; }
+h4 { font-size: 17px; line-height: 1.4; margin: 0; font-weight: 600; }
+p { margin: 0 0 1em; max-width: 66ch; }
+p:last-child { margin-bottom: 0; }
+a { color: var(--link); text-underline-offset: 3px; }
+img { display: block; max-width: 100%; height: auto; }
+em { font-family: "Libre Baskerville", Georgia, serif; }
+:focus-visible { outline: 2px solid var(--key); outline-offset: 3px; }
+.mut { color: var(--mut); }
+.wrap { width: min(1240px, 100% - 40px); margin-inline: auto; }
+section { padding: clamp(64px, 9vw, 120px) 0; border-top: 1px solid var(--line); }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; z-index: 9; background: var(--btn); color: var(--btn-ink); padding: 10px 16px; }
+
+/* top bar */
+.bar { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); transition: background-color .3s; }
+.bar .wrap { display: flex; align-items: center; gap: 28px; height: 60px; }
+.bar a { color: var(--ink); text-decoration: none; font-size: 15px; }
+.bar nav { display: flex; gap: 24px; margin-left: auto; }
+.bar nav a:hover { text-decoration: underline; }
+.mode { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; color: var(--ink); cursor: pointer; }
+.mode svg { width: 21px; height: 21px; }
+.moon { display: none; }
+[data-mode="light"] .sun { display: none; }
+[data-mode="light"] .moon { display: block; }
+
+/* cover */
+.cover { min-height: calc(100svh - 61px); display: grid; align-content: center; padding: 56px 0; border: 0; }
+.cover .lead { font: italic 400 clamp(18px, 2.2vw, 27px)/1.5 "Libre Baskerville", Georgia, serif; margin: 28px 0 0; max-width: 34em; }
+.cover .prog { margin: 44px 0 0; }
+.cover .areas { margin: 4px 0 0; color: var(--mut); }
+.btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: var(--btn); color: var(--btn-ink); border: 1px solid var(--btn); text-decoration: none; font-weight: 600; font-size: 16px; }
+.btn.line { background: none; color: var(--ink); }
+.btn:hover { text-decoration: underline; }
+
+/* why */
+.why { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 300px); gap: clamp(32px, 7vw, 110px); align-items: start; }
+.why p { font-size: clamp(18px, 1.7vw, 21px); }
+
+/* three areas, skills, letters */
+.cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px clamp(24px, 4vw, 56px); }
+.cols > div { border-top: 1px solid var(--ink); padding-top: 18px; }
+.cols p { font-size: 16px; margin-top: 10px; }
+.cols h3 { font-size: 21px; }
+
+/* projects */
+.proj { padding: clamp(48px, 7vw, 88px) 0; border-top: 1px solid var(--line); }
+.proj:first-of-type { border-top: 0; padding-top: 8px; }
+.proj header { display: grid; gap: 10px; margin-bottom: 32px; }
+.proj header p { color: var(--mut); }
+.body { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 36px clamp(28px, 5vw, 72px); align-items: start; }
+dl { margin: 0; display: grid; gap: 18px; }
+dt { font-weight: 600; }
+dd { margin: 2px 0 0; }
+.role { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 14px 0; }
+figure { margin: 0; }
+figcaption { color: var(--mut); font-size: 14.5px; line-height: 1.5; margin-top: 12px; max-width: 72ch; }
+.fig-t { font-weight: 600; margin: 0 0 10px; }
+.strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
+.strip.two { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 32px; }
+.strip.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.strip img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.strip.two img { aspect-ratio: auto; object-fit: contain; }
+.strip figcaption { margin-top: 8px; }
+.eq { font: 400 clamp(24px, 3.4vw, 42px)/1.4 "Libre Baskerville", Georgia, serif; margin: 0 0 26px; }
+.eq i { font-style: italic; }
+.eq sub, .eq sup { font-size: .58em; line-height: 0; }
+.eq mark { background: var(--mark); color: var(--mark-ink); padding: 0 .18em; border-bottom: 3px solid var(--key); }
+.map-l { display: none; }
+[data-mode="light"] .map-l { display: block; }
+[data-mode="light"] .map-d { display: none; }
+
+/* charts */
+svg.ch { display: block; width: 100%; overflow: visible; font: 13.5px "DM Sans", system-ui, sans-serif; }
+.ch text { fill: var(--mut); }
+.ch .lab { fill: var(--ink); }
+.ch .k { fill: var(--key); font-weight: 600; }
+.ch .r { fill: var(--ref); font-weight: 600; }
+.ch .g { stroke: var(--grid); }
+.ch .ax { stroke: var(--mut); }
+
+/* experience, education */
+.row { display: grid; grid-template-columns: minmax(0, 210px) minmax(0, 1fr); gap: 8px 40px; padding: 26px 0; border-top: 1px solid var(--line); }
+.row h3 { font-size: 21px; }
+.row p { margin-top: 8px; }
+.exp { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 300px); gap: clamp(32px, 6vw, 80px); align-items: start; }
+.cert { padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: min(420px, 100%); margin-top: 18px; }
+dialog { border: 0; padding: 0; background: var(--bg); max-width: min(1200px, 94vw); }
+dialog::backdrop { background: rgb(0 0 0 / .85); }
+dialog button { display: block; margin-left: auto; min-height: 44px; padding: 0 20px; background: none; border: 0; color: var(--ink); font: inherit; cursor: pointer; }
+table { border-collapse: collapse; width: 100%; margin-top: 56px; }
+caption { text-align: left; font-weight: 600; padding-bottom: 12px; }
+th, td { text-align: left; vertical-align: top; padding: 13px 16px 13px 0; border-top: 1px solid var(--line); }
+th { font-weight: 600; width: 32%; }
+.letters > div { border: 1px dashed var(--mut); padding: 26px 22px; }
+.letters p { margin: 6px 0 0; }
+
+footer { border-top: 1px solid var(--line); padding: clamp(56px, 8vw, 100px) 0 40px; }
+footer .mail { font: 700 clamp(18px, 3.6vw, 40px)/1.3 "Libre Baskerville", Georgia, serif; color: var(--ink); overflow-wrap: anywhere; }
+footer .links { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 26px 0 56px; }
+footer small { color: var(--mut); font-size: 14px; }
+
+@media (max-width: 860px) {
+  .bar nav { display: none; }
+  .mode { margin-left: auto; }
+  .why, .body, .exp { grid-template-columns: minmax(0, 1fr); }
+  .why img { max-width: 220px; }
+  .exp figure { max-width: 300px; }
+  .cols { grid-template-columns: minmax(0, 1fr); }
+  .strip, .strip.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .strip.three figure:first-child { grid-column: 1 / -1; }
+  .strip.three figure:first-child img { aspect-ratio: 4 / 3; }
+  .row { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+@media print { .bar, .btns { display: none; } }
